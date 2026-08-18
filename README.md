@@ -35,7 +35,7 @@ The vault takes its starting point from [Kepano’s Obsidian Vault Template](htt
 3. Configure Obsidian’s Templates and Daily Notes features if desired, then use `Templates/` as the source directory.
 4. Capture your own rough thoughts in `Inbox/`; save public articles, papers, videos, repositories, and documentation in `Clippings/`.
 5. Keep new material at `ai: deny` until it has been reviewed and sanitized.
-6. Read the [User Handbook](Documentation/User%20Handbook.md) before configuring optional community plugins or AI-assisted workflows.
+6. Read the [[Documentation/User Handbook|User Handbook]] before configuring optional community plugins or AI-assisted workflows.
 
 The vault works as ordinary Markdown without optional plugins. Its richer views use native Obsidian properties, Bases, templates, backlinks, and search.
 
@@ -51,11 +51,11 @@ The operating model intentionally separates raw inputs from reusable knowledge. 
 
 For the complete workflow, metadata vocabulary, safety boundary, plugin configuration, and maintenance guidance, see:
 
-- [User Handbook](Documentation/User%20Handbook.md)
-- [Vault Guide](Documentation/Vault%20Guide.md)
-- [Frontmatter Reference](Documentation/Frontmatter%20Reference.md)
-- [Knowledge System Design](Documentation/Knowledge%20System%20Design.md)
-- [Agent policy](AGENTS.md) and [workflow contract](SKILLS.md)
+- [[Documentation/User Handbook|User Handbook]]
+- [[Documentation/Vault Guide|Vault Guide]]
+- [[Documentation/Frontmatter Reference|Frontmatter Reference]]
+- [[Documentation/Knowledge System Design|Knowledge System Design]]
+- [[AGENTS|Agent policy]] and [[SKILLS|workflow contract]]
 
 ## Design principles
 
@@ -83,4 +83,4 @@ This template is adapted from [Kepano’s Obsidian Vault Template](https://githu
 
 Make this vault your own: revise its templates, categories, and workflows to fit your practice. Review the policy and documentation before changing the AI workflow or adding plugins, especially where content privacy and agent access are involved.
 
-Licensed under the [MIT License](LICENSE).
+Licensed under the [[LICENSE|MIT License]].
