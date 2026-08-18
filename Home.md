@@ -47,9 +47,9 @@
 
 ## Operating shortcuts
 
-- [[README|Master Handbook & Workflows]]
+- [[Documentation/User Handbook|User handbook & workflows]]
 - [[Documentation/Vault Guide|Vault operating rules]]
 - [[Documentation/Frontmatter Reference|Frontmatter field guide]]
 - [[AGENTS|Agent policy]]
 - [[SKILLS|Workflow contracts]]
-- [[Documentation/knowledge management plan|Historical implementation record]]
+- [[Documentation/Knowledge System Design|Knowledge system design]]

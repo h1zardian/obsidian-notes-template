@@ -83,5 +83,6 @@ Optional tools extend the experience but are not the system of record:
 
 - [[Documentation/Vault Guide]] — architecture, data boundary, lifecycle, and plugin policy.
 - [[Documentation/Frontmatter Reference]] — allowed property names, values, examples, and ownership.
+- [[Documentation/Knowledge System Design]] — the system’s philosophy, framework, and implementation choices.
 - [[AGENTS]] — mandatory agent policy.
 - [[SKILLS]] — workflow input, output, and promotion contract.
