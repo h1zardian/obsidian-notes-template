@@ -1,4 +1,4 @@
-# Technical Second Brain
+# Obsidian Template
 
 A local-first [Obsidian](https://obsidian.md/) vault template for building durable technical knowledge across computing foundations and academic research.
 
