@@ -1,0 +1,30 @@
+filters:
+  and:
+    - file.folder == ""
+    - file.ext == "md"
+    - note.type == "investigation"
+properties:
+  file.name:
+    displayName: Investigation
+  note.status:
+    displayName: Status
+  note.start:
+    displayName: Started
+  note.end:
+    displayName: Ended
+  note.categories:
+    displayName: Categories
+views:
+  - type: table
+    name: Active investigations
+    order:
+      - file.name
+      - status
+      - start
+      - end
+      - categories
+    sort:
+      - property: status
+        direction: ASC
+      - property: end
+        direction: ASC

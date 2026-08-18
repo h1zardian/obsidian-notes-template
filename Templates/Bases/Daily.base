@@ -1,0 +1,18 @@
+filters:
+  and:
+    - file.inFolder("Daily")
+    - file.ext == "md"
+properties:
+  file.name:
+    displayName: Day
+  file.mtime:
+    displayName: Updated
+views:
+  - type: table
+    name: Recent days
+    order:
+      - file.name
+      - file.mtime
+    sort:
+      - property: file.name
+        direction: DESC

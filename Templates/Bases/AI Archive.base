@@ -1,0 +1,29 @@
+filters:
+  and:
+    - file.inFolder("AI/Archive")
+    - file.ext == "md"
+    - note.type == "agent-proposal"
+    - note.status == "accepted" || note.status == "rejected"
+properties:
+  file.name:
+    displayName: Proposal
+  note.source-note:
+    displayName: Source
+  note.workflow:
+    displayName: Workflow
+  note.decision:
+    displayName: Decision
+  note.created:
+    displayName: Created
+views:
+  - type: table
+    name: Recent decisions
+    order:
+      - file.name
+      - source-note
+      - workflow
+      - decision
+      - created
+    sort:
+      - property: created
+        direction: DESC

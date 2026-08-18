@@ -1,0 +1,44 @@
+filters:
+  and:
+    - file.inFolder("Clippings")
+    - file.ext == "md"
+    - note.type == "clipping"
+properties:
+  file.name:
+    displayName: Source
+  note.source:
+    displayName: Canonical URL
+  note.retrieved:
+    displayName: Retrieved
+  note.reviewed:
+    displayName: Distilled
+  note.sensitivity:
+    displayName: Sensitivity
+  note.ai:
+    displayName: Ready for AI
+views:
+  - type: table
+    name: Sources awaiting distillation
+    filters:
+      and:
+        - note.reviewed == null
+    order:
+      - file.name
+      - retrieved
+      - sensitivity
+      - ai
+    sort:
+      - property: retrieved
+        direction: ASC
+  - type: table
+    name: Recently distilled
+    filters:
+      and:
+        - note.reviewed != null
+    order:
+      - file.name
+      - reviewed
+      - source
+    sort:
+      - property: reviewed
+        direction: DESC

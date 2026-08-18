@@ -1,0 +1,68 @@
+filters:
+  and:
+    - file.folder == ""
+    - file.ext == "md"
+    - note.status == "draft" || note.status == "active" || note.status == "evergreen"
+properties:
+  file.name:
+    displayName: Note
+  note.type:
+    displayName: Type
+  note.status:
+    displayName: Status
+  note.categories:
+    displayName: Categories
+  note.topics:
+    displayName: Topics
+  note.technologies:
+    displayName: Technologies
+  note.reviewed:
+    displayName: Reviewed
+  note.ai:
+    displayName: Agent eligible
+views:
+  - type: table
+    name: Recent
+    order:
+      - file.name
+      - type
+      - status
+      - categories
+      - topics
+      - technologies
+    sort:
+      - property: file.mtime
+        direction: DESC
+    columnSize:
+      note.type: 146
+  - type: table
+    name: Agent eligible
+    filters:
+      and:
+        - note.ai == "allow"
+    order:
+      - file.name
+      - type
+      - categories
+      - topics
+      - technologies
+  - type: table
+    name: By type
+    groupBy:
+      property: type
+      direction: ASC
+  - type: table
+    name: By category
+    groupBy:
+      property: categories
+      direction: ASC
+  - type: table
+    name: By topic
+    groupBy:
+      property: topics
+      direction: ASC
+  - type: table
+    name: By technology
+    groupBy:
+      property: technologies
+      direction: ASC

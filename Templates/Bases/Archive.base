@@ -1,0 +1,27 @@
+filters:
+  and:
+    - file.inFolder("Archive")
+    - file.ext == "md"
+properties:
+  file.name:
+    displayName: Raw capture
+  note.type:
+    displayName: Type
+  note.status:
+    displayName: Status
+  note.created:
+    displayName: Captured
+  note.sensitivity:
+    displayName: Sensitivity
+views:
+  - type: table
+    name: Recent archived captures
+    order:
+      - file.name
+      - type
+      - status
+      - created
+      - sensitivity
+    sort:
+      - property: created
+        direction: DESC

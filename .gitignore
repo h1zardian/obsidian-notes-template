@@ -1,0 +1,17 @@
+# Obsidian: keep portable vault configuration; omit machine-local state and binaries.
+.obsidian/appearance.json
+.obsidian/hotkeys.json
+.obsidian/workspace.json
+.obsidian/graph.json
+.obsidian/themes/
+.obsidian/plugins/
+.trash/*
+
+# Credentials and local secrets never belong in this vault.
+.env
+.env.*
+*.pem
+*.key
+
+# Operating-system metadata.
+.DS_Store

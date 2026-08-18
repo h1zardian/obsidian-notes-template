@@ -1,0 +1,30 @@
+filters:
+  and:
+    - file.folder == ""
+    - file.ext == "md"
+    - note.categories.contains(this)
+properties:
+  file.name:
+    displayName: Note
+  note.type:
+    displayName: Type
+  note.status:
+    displayName: Status
+  note.topics:
+    displayName: Topics
+  note.technologies:
+    displayName: Technologies
+  note.reviewed:
+    displayName: Reviewed
+views:
+  - type: table
+    name: Notes
+    order:
+      - file.name
+      - type
+      - status
+      - topics
+      - technologies
+    sort:
+      - property: file.mtime
+        direction: DESC

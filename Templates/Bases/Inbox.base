@@ -1,0 +1,30 @@
+filters:
+  and:
+    - file.inFolder("Inbox")
+    - file.ext == "md"
+    - note.type == "capture"
+    - note.status == "inbox"
+properties:
+  file.name:
+    displayName: Capture
+  note.created:
+    displayName: Created
+  note.categories:
+    displayName: Categories
+  note.topics:
+    displayName: Topics
+  note.sensitivity:
+    displayName: Sensitivity
+  note.ai:
+    displayName: Ready for AI
+views:
+  - type: table
+    name: Oldest first
+    order:
+      - file.name
+      - created
+      - sensitivity
+      - ai
+    sort:
+      - property: created
+        direction: ASC

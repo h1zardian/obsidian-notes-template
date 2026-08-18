@@ -1,0 +1,31 @@
+filters:
+  and:
+    - file.folder == ""
+    - file.ext == "md"
+    - note.type == "work-insight"
+properties:
+  file.name:
+    displayName: Insight
+  note.ai:
+    displayName: Agent eligible
+  note.confidence:
+    displayName: Confidence
+  note.categories:
+    displayName: Categories
+  note.technologies:
+    displayName: Technologies
+views:
+  - type: table
+    name: By agent eligibility
+    groupBy:
+      property: ai
+      direction: ASC
+    order:
+      - file.name
+      - confidence
+      - categories
+      - technologies
+    columnSize:
+      file.name: 126
+      note.confidence: 186
+      note.categories: 214

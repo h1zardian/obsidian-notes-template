@@ -1,0 +1,37 @@
+filters:
+  and:
+    - file.folder == ""
+    - file.ext == "md"
+    - note.type == "learning"
+properties:
+  file.name:
+    displayName: Learning note
+  note.reviewed:
+    displayName: Reviewed
+  note.categories:
+    displayName: Categories
+  note.source:
+    displayName: Source
+views:
+  - type: table
+    name: Recent learning
+    order:
+      - file.name
+      - reviewed
+      - categories
+      - source
+    sort:
+      - property: created
+        direction: DESC
+  - type: table
+    name: Learning to revisit
+    filters:
+      and:
+        - note.reviewed == null
+    order:
+      - file.name
+      - categories
+      - source
+    columnSize:
+      file.name: 443
+      note.categories: 336

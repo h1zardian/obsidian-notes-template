@@ -1,0 +1,32 @@
+filters:
+  and:
+    - file.inFolder("AI/Inbox")
+    - file.ext == "md"
+    - note.type == "agent-proposal"
+    - note.status == "proposed"
+properties:
+  file.name:
+    displayName: Proposal
+  note.source-note:
+    displayName: Source
+  note.workflow:
+    displayName: Workflow
+  note.agent:
+    displayName: Agent
+  note.model:
+    displayName: Model
+  note.created:
+    displayName: Created
+views:
+  - type: table
+    name: Pending review
+    order:
+      - file.name
+      - source-note
+      - workflow
+      - agent
+      - model
+      - created
+    sort:
+      - property: created
+        direction: ASC
